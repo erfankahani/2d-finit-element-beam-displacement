@@ -1,0 +1,157 @@
+ENTITIES
+POINT
+Num: 1 HigherEntity: 2 conditions: 0 material: 0
+LAYER: Layer0
+Coord: 0.0 0.0 0.0
+END POINT
+POINT
+Num: 2 HigherEntity: 2 conditions: 0 material: 0
+LAYER: Layer0
+Coord: 5.0 0.0 0.0
+END POINT
+POINT
+Num: 3 HigherEntity: 2 conditions: 0 material: 0
+LAYER: Layer0
+Coord: 5.0 2.0 0.0
+END POINT
+POINT
+Num: 4 HigherEntity: 2 conditions: 0 material: 0
+LAYER: Layer0
+Coord: 0.0 2.0 0.0
+END POINT
+NURBLINE
+Num: 1 HigherEntity: 1 conditions: 0 material: 0
+LAYER: Layer0
+Points: 1 2
+Number of Control Points= 2 Degree= 1
+Point 1 coords:0.0,0.0,0.0
+Point 2 coords:5.0,0.0,0.0
+Number of knots= 4
+knot 1 value=0.0
+knot 2 value=0.0
+knot 3 value=1.0
+knot 4 value=1.0
+Non rational
+TotalLength= 5.0
+END NURBLINE
+NURBLINE
+Num: 2 HigherEntity: 1 conditions: 0 material: 0
+LAYER: Layer0
+Points: 2 3
+Number of Control Points= 2 Degree= 1
+Point 1 coords:5.0,0.0,0.0
+Point 2 coords:5.0,2.0,0.0
+Number of knots= 4
+knot 1 value=0.0
+knot 2 value=0.0
+knot 3 value=1.0
+knot 4 value=1.0
+Non rational
+TotalLength= 2.0
+END NURBLINE
+NURBLINE
+Num: 3 HigherEntity: 1 conditions: 0 material: 0
+LAYER: Layer0
+Points: 4 3
+Number of Control Points= 2 Degree= 1
+Point 1 coords:0.0,2.0,0.0
+Point 2 coords:5.0,2.0,0.0
+Number of knots= 4
+knot 1 value=0.0
+knot 2 value=0.0
+knot 3 value=1.0
+knot 4 value=1.0
+Non rational
+TotalLength= 5.0
+END NURBLINE
+NURBLINE
+Num: 4 HigherEntity: 1 conditions: 0 material: 0
+LAYER: Layer0
+Points: 1 4
+Number of Control Points= 2 Degree= 1
+Point 1 coords:0.0,0.0,0.0
+Point 2 coords:0.0,2.0,0.0
+Number of knots= 4
+knot 1 value=0.0
+knot 2 value=0.0
+knot 3 value=1.0
+knot 4 value=1.0
+Non rational
+TotalLength= 2.0
+END NURBLINE
+NURBSURFACE
+Num: 1 HigherEntity: 0 conditions: 0 material: 0
+LAYER: Layer0
+Meshing Info: (num=2,NOE=1) Elemtype=0 IsStructured=0 Meshing=Default size=50
+NumLines: 4
+Line: 1 Orientation: SAME1ST
+Line: 2 Orientation: SAME1ST
+Line: 3 Orientation: DIFF1ST
+Line: 4 Orientation: DIFF1ST
+Number of Control Points= 2 2 Degree= 1 1
+Point 1,1 coords:0.0,0.0,0.0
+Point 1,2 coords:5.0,0.0,0.0
+Point 2,1 coords:0.0,2.0,0.0
+Point 2,2 coords:5.0,2.0,0.0
+Number of knots in U= 4
+knot 1 value=0.0
+knot 2 value=0.0
+knot 3 value=1.0
+knot 4 value=1.0
+Number of knots in V= 4
+knot 1 value=0.0
+knot 2 value=0.0
+knot 3 value=1.0
+knot 4 value=1.0
+Non rational
+IsTrimmed: 0
+Center: 2.5 1.0 0.0
+Normal: 0.0 0.0 1.0
+END NURBSURFACE
+END ENTITIES
+MESH dimension 3 ElemType Triangle Nnode 3
+Coordinates
+    1               0               2               0
+    2               1               2               0
+    3               0               1               0
+    4             1.5     0.961462336               0
+    5               2               2               0
+    6               0               0               0
+    7               1               0               0
+    8             2.5      1.03853766               0
+    9               2               0               0
+   10               3               2               0
+   11               3               0               0
+   12             3.5     0.961462336               0
+   13               4               2               0
+   14               4               0               0
+   15               5               2               0
+   16               5               1               0
+   17               5               0               0
+End Coordinates
+
+Elements
+1 6 7 3
+2 14 17 16
+3 13 10 12
+4 1 3 2
+5 9 11 8
+6 16 15 13
+7 5 2 4
+8 7 9 4
+9 10 5 8
+10 11 14 12
+11 4 9 8
+12 4 8 5
+13 12 14 16
+14 7 4 3
+15 10 8 12
+16 12 8 11
+17 4 2 3
+18 13 12 16
+End Elements
+PROBLEM DATA
+END PROBLEM DATA
+INTERVAL NUMBER: 1
+INTERVAL DATA
+END INTERVAL DATA

@@ -1,0 +1,14 @@
+# ---- MATLAB ----
+*.asv
+*.m~
+*.mat
+*.mex*
+slprj/
+
+# ---- Office temporary files ----
+~$*
+
+# ---- OS files ----
+Thumbs.db
+desktop.ini
+.DS_Store
